@@ -83,7 +83,7 @@ select @path, title, governance.owner where status = "draft" or tags contains "l
 
 What answered comes back as rows: one row per container, one column per flyleaf key. Tick recursive and it descends; leave it and it does not.
 
-Select a row and that container is beside the table — what its content file is called, how large it is, and its whole description as a tree you can read. Press Open content file and the document goes to whatever your system opens that kind of file with.
+Select a row and that container is beside the table: what its content file is called, how large it is, and its whole description as a tree you can read. Press Open content file and the document goes to whatever your system opens that kind of file with.
 
 WHAT THE LANGUAGE IS
 
@@ -93,7 +93,7 @@ A key a container does not have comes back as an empty cell rather than failing 
 
 WHAT IT TELLS YOU THAT IT DID NOT DO
 
-A file it could not read is skipped and said so, under the rows. A comparison that crossed types is counted and said so — asking for pages over ten, where one container's pages is the word "many", is neither true nor false, and the row's absence is otherwise the only evidence. A short answer that does not say it is short is a wrong answer.
+A file it could not read is skipped and said so, under the rows. A comparison that crossed types is counted and said so, because asking for pages over ten, where one container's pages is the word "many", is neither true nor false, and the row's absence is otherwise the only evidence. A short answer that does not say it is short is a wrong answer.
 
 WHAT IT DOES NOT DO
 
