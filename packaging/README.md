@@ -27,8 +27,8 @@ both are committed rather than one being derived, because a corner is a drawing
 decision and not a regex over somebody else's markup.
 
 Which one a place wants depends on whose job the corner is. A store masks what
-it is handed and takes the square. Everything that draws what it is given — a
-Windows icon directory, a macOS icon family, a Linux launcher — takes the
+it is handed and takes the square. Everything that draws what it is given (a
+Windows icon directory, a macOS icon family, a Linux launcher) takes the
 rounded one.
 
     cargo run --manifest-path packaging/make-icons/Cargo.toml
