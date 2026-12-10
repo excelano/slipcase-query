@@ -12,10 +12,10 @@
 # Nothing else reads this. The GitHub release, the Debian changelog and the
 # AppStream entry take commit subjects.
 
-version = "0.4.1"
+version = "0.5.0"
 
 [locales]
 [locales.de-de]
-whats-new = "Sicherheitsversion: Die ZIP-Bibliothek, mit der Slipcase Query Container liest, ist auf 9.7 aktualisiert und schließt damit eine kritische und mehrere schwere Lücken beim Lesen von Archiven. Ein Eintrag, der sich beim Entpacken über seine angegebene Größe hinaus ausdehnt oder den Slipcase Query nicht entpacken kann, wird abgewiesen, bevor er gelesen wird. Ein Container im Format der Version 1.0 wird als Version gemeldet, die Slipcase Query nicht liest, statt als fehlerhaft. Eine Gleitkommazahl im Flyleaf erscheint so, wie sie geschrieben steht: nan wird nicht mehr als inf angezeigt."
+whats-new = "Abfragen kennen die Spalte @verdict: where @verdict = 'conformant' liefert nur konforme Container, where @verdict != 'conformant' findet die übrigen. @path trennt Verzeichnisse auf jeder Plattform mit / und findet einen Dateinamen, gleich in welcher Unicode-Form das Dateisystem ihn gespeichert hat. Beschädigte Container werden so beurteilt, wie die Spezifikation es jetzt genau festlegt."
 [locales.en-us]
-whats-new = "Security release: the ZIP library Slipcase Query reads containers with moves to 9.7, closing a critical and several high-severity flaws in archive reading. A member that inflates past its recorded size, or that Slipcase Query cannot decode, is refused before it is read. A container in the version 1.0 format is reported as a version Slipcase Query does not read, rather than as broken. A float in the flyleaf shows as it is written: a nan no longer reads as inf."
+whats-new = "Queries know a @verdict column: where @verdict = 'conformant' returns only conformant containers, and where @verdict != 'conformant' finds the rest. @path separates directories with / on every platform, and finds a file name whichever Unicode form the file system stored it in. Damaged containers are judged as the specification now states precisely."
