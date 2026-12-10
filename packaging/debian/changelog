@@ -1,3 +1,9 @@
+slipcase-query (0.5.0) unstable; urgency=low
+
+  * New upstream release.
+
+ -- David M. Anderson <david.anderson@excelano.com>  Thu, 10 Dec 2026 13:01:37 -0600
+
 slipcase-query (0.4.1) unstable; urgency=low
 
   * A float in a flyleaf shows as it is written, so nan reads nan rather than inf
