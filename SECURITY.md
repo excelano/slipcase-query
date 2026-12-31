@@ -34,4 +34,4 @@ Nothing that persists. There is no settings file, no recent-folders list, no cac
 
 ## Verifying releases
 
-Every GitHub release carries the `.deb` packages, the MSIX and the macOS binary, built by `build-release`, the release program in excelano/shipping, from the tagged commit using the packaging under `packaging/` in this repository, which is public and auditable. The release attaches no checksum file, so a download from it is vouched for only by where it came from. Packages served from the Excelano apt repository are signed; https://excelano.com/apt/ has the key and the one-line setup.
+Every GitHub release carries the `.deb` packages, the MSIX and the macOS binary, built by `build-release`, the release program in excelano/shipping, from the tagged commit using the packaging under `packaging/` in this repository, which is public and auditable. To check a file downloaded from the release page by hand, compare its `sha256sum` with the digest GitHub lists for that asset. Packages served from the Excelano apt repository are signed; https://excelano.com/apt/ has the key and the one-line setup.
