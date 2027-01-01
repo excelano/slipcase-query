@@ -19,6 +19,8 @@
 // that is where a panic message still has somewhere to go.
 #![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]
 
+mod command_line;
+
 use std::path::PathBuf;
 use std::sync::mpsc;
 
@@ -91,6 +93,7 @@ fn window_icon() -> Option<egui::IconData> {
 const FIRST_QUERY: &str = "select *";
 
 fn main() -> eframe::Result {
+    command_line::answer();
     // One reading of the platform, handed to this application and to the widget
     // that draws the flyleaf tree inside its window. `flyleaf` carries its own
     // catalogue — a published crate has to — and takes a tag rather than a
@@ -116,7 +119,7 @@ fn main() -> eframe::Result {
     // macOS is the one platform that does not deliver this as `argv[1]`: it
     // sends an Apple Event, which `opened_document.rs` will answer when the Mac
     // lane is built. Until then this arm is Linux and Windows.
-    let opened = std::env::args_os().nth(1).map(PathBuf::from);
+    let opened = command_line::documents().next();
 
     let viewport = egui::ViewportBuilder::default()
         .with_app_id(APP_ID)

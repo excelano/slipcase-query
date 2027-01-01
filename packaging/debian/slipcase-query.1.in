@@ -18,7 +18,13 @@ It reads the flyleaf in place and never unpacks a content file to answer a query
 keeps no index and no state, so every query is a fresh scan and the answer is
 what is on disk now. It never writes a container.
 .SH OPTIONS
-There are none.
+.TP
+.B \-h ", " \-\-help
+Print a summary and open no window.
+.TP
+.B \-V ", " \-\-version
+Print the version and open no window.
+.PP
 .B Slipcase Query
 is a window, not a command-line interface;
 .BR slipql (1)
