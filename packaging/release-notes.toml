@@ -12,10 +12,14 @@
 # Nothing else reads this. The GitHub release, the Debian changelog and the
 # AppStream entry take commit subjects.
 
-version = "0.5.0"
+version = "0.5.1"
 
 [locales]
 [locales.de-de]
-whats-new = "Abfragen kennen die Spalte @verdict: where @verdict = 'conformant' liefert nur konforme Container, where @verdict != 'conformant' findet die übrigen. @path trennt Verzeichnisse auf jeder Plattform mit / und findet einen Dateinamen, gleich in welcher Unicode-Form das Dateisystem ihn gespeichert hat. Beschädigte Container werden so beurteilt, wie die Spezifikation es jetzt genau festlegt."
+whats-new = """
+Eine Wartungsversion. An Aussehen und Bedienung der App ändert sich nichts.
+"""
 [locales.en-us]
-whats-new = "Queries know a @verdict column: where @verdict = 'conformant' returns only conformant containers, and where @verdict != 'conformant' finds the rest. @path separates directories with / on every platform, and finds a file name whichever Unicode form the file system stored it in. Damaged containers are judged as the specification now states precisely."
+whats-new = """
+A maintenance release. Nothing changes in how the app looks or works.
+"""
